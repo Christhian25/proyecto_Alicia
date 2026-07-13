@@ -1,0 +1,140 @@
+body {
+    /* Agrupamos el fondo correctamente para evitar conflictos */
+    background: rgb(5, 66, 20) url('/Imagenes/venezuela.jpg') no-repeat center center fixed;
+    background-size: cover; 
+    
+    /* Eliminamos el flex de aquí para no romper Bootstrap */
+    min-height: 100vh;  
+    margin: 0;
+}
+
+
+.container path {
+    fill: rgb(0, 0, 0);
+    stroke: wheat;
+    stroke-width: 2px;
+}
+
+.container :hover {
+    fill: #800000bd;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+.contenedor { 
+    display: flex;
+    height: 100vh;
+    justify-content: space-between;
+    
+    padding: .1rem;
+ }
+
+.nav-link {
+    color: #ffffff; 
+    transition: all 0.3s ease; 
+    border-radius: 4px; 
+    padding: 8px 16px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important; 
+    background-color: #343a40; 
+    padding-left: 20px;        
+}
+
+
+/* Paleta de colores basada en la imagen */
+:root {
+    --bg-dark-main: #dbc6c66b;
+    --box-bg: #291e1e4b;
+    --header-bg: #291e1e4b;
+    --text-orange: #352e2c;
+    --text-light: #ece6d0;
+    --border-orange: #d96b43;
+}
+
+/* Contenedor general */
+.custom-dashboard {
+    background-color: var(--bg-dark-main);
+    color: var(--text-light);
+    font-family: 'Courier New', Courier, monospace; /* Tipografía estilo retro de la foto */
+}
+
+/* Caja de Encabezado */
+.header-box {
+    background-color: var(--header-bg);
+    border: 2px solid var(--border-orange);
+    border-radius: 8px;
+}
+.main-title {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+}
+.sub-title {
+    color: var(--text-orange);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Botones especiales */
+.btn-back {
+    background-color: var(--text-orange);
+    color: white;
+    border: none;
+}
+.btn-back:hover { background-color: #b5532f; color: white; }
+
+.btn-info-custom {
+    background-color: transparent;
+    color: var(--text-orange);
+    border: 1px solid var(--border-orange);
+}
+
+/* Cajas de Contenido */
+.content-box {
+    background-color: var(--box-bg);
+    border: 1px solid var(--border-orange);
+    border-radius: 12px;
+}
+.section-title {
+    color: var(--text-orange);
+    font-size: 1.4rem;
+    border-bottom: 1px solid #332b2b;
+    padding-bottom: 10px;
+}
+.section-body p {
+    color: var(--text-light);
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 0.95rem;
+}
+
+/* Marcos para fotos y carrusel */
+.photo-border {
+    border: 2px solid var(--border-orange);
+    border-radius: 4px;
+}
+
+/* Tarjetas de Datos Curiosos */
+.info-card {
+    background-color: #1413134f;
+    border: 1px dashed #3a3535;
+    border-radius: 6px;
+}
+.text-muted-custom {
+    color: #c9c2b1;
+}
+
+/* Círculo Jirajaras overlay */
+.badge-overlay {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    opacity: 0.9;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+

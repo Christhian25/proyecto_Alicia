@@ -1,0 +1,161 @@
+body{
+    background: rgb(5, 66, 20);
+    display: flex;
+    background-image: url('/Imagenes/venezuela.jpg');
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;  
+}
+
+.container{
+    width: 50%;
+}
+
+.container path {
+    fill: rgb(0, 0, 0);
+    stroke: wheat;
+    stroke-width: 2px;
+}
+
+.container :hover {
+    fill: #800000bd;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+.contenedor { 
+    display: flex;
+    height: 100vh;
+    justify-content: space-between;
+    
+    padding: .1rem;
+ }
+
+
+.sidebar {
+    width: 250px;
+    background-color: #2c3e50bd;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul { list-style: none; margin-top: 20px; }
+.sidebar li { padding: 10px 0; }
+.sidebar a { color: white; text-decoration: none; font-size: 20px; font-weight: bold; display: block;}
+.sidebar a:hover { color: #f1c40f; background-color: #34495e;  padding-left: 25px;  }
+
+
+.main-content { flex: 1; display: flex; flex-direction: column; }
+
+.topbar {
+    height: 60px;
+    background: #ecf0f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid #bdc3c7;
+}
+
+.contenido { padding: 80px; }
+
+
+
+.slider-wrapper{
+    position: relative;
+    max-width: 500px;
+    margin-top: 100px;
+    border: 5px solid rgb(41, 37, 71);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.slider{
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow-x: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 .25rem .5rem #21212126;
+    border-radius: .25rem;
+}
+
+.slider img{
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0; 
+    transition: opacity ease 1s;
+}
+
+.slide-nav{
+    display: flex;
+    column-gap: 1rem;
+    position: relative;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.slide-nav a{
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background-color: #ffff;
+    opacity: .75;
+    transition: opacity ease 250ms;
+}
+
+.slide-nav a:hover{
+    opacity: 100%;
+}
+
+.slider img.active{
+    opacity: 1;
+}
+
+.contenedor-cards {
+    display: flex;
+    flex-wrap: wrap; 
+    
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.623);
+    width: 300px;
+    border-radius: 15px; 
+    border: 1px solid #ddd;
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+
